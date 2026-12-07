@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>성기현 · QA Engineer · 6년 9개월</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#F5F7F8;--ink:#1B2530;--sub:#56636F;--rule:#D5DCE1;--acc:#0F6E8C;--tint:#E4F0F3;--paper:#fff}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.7 "Noto Sans KR",system-ui,-apple-system,"Malgun Gothic",sans-serif;-webkit-font-smoothing:antialiased}
+a{color:var(--acc);text-underline-offset:3px}
+a:focus-visible,summary:focus-visible{outline:3px solid var(--acc);outline-offset:3px;border-radius:3px}
+.wrap{max-width:860px;margin:0 auto;padding:0 24px}
+nav{border-bottom:1px solid var(--rule);background:var(--bg);position:sticky;top:0;z-index:5}
+nav .wrap{display:flex;gap:24px;align-items:center;height:52px;font-size:15px}
+nav b{margin-right:auto;font-weight:700}
+nav a{color:var(--sub);text-decoration:none}
+nav a:hover{color:var(--ink)}
+header{padding:72px 0 40px}
+header p.role{margin:0 0 12px;color:var(--sub);font-size:15px}
+h1{margin:0 0 20px;font-size:clamp(28px,5vw,42px);line-height:1.3;font-weight:700;letter-spacing:-.02em;word-break:keep-all}
+header p.lead{margin:0;max-width:640px;font-size:18px;color:var(--ink);word-break:keep-all}
+h2{margin:0 0 8px;font-size:22px;font-weight:700;letter-spacing:-.01em}
+section{padding:48px 0;border-top:1px solid var(--rule)}
+.note{margin:0 0 24px;color:var(--sub);font-size:14px}
+/* core rows */
+.rows{margin:0;border:1px solid var(--rule);background:var(--paper)}
+.row{display:grid;grid-template-columns:150px 1fr;border-top:1px solid var(--rule)}
+.row:first-child{border-top:0}
+.row dt{padding:20px;background:var(--tint);font-weight:700;color:#0A4B60;border-right:1px solid var(--rule)}
+.row dd{margin:0;padding:20px;word-break:keep-all}
+@media (max-width:620px){.row{grid-template-columns:1fr}.row dt{border-right:0;border-bottom:1px solid var(--rule);padding:12px 16px}.row dd{padding:16px}}
+/* guide */
+.guide{width:100%;border-collapse:collapse;background:var(--paper);border:1px solid var(--rule);font-size:15px}
+.guide td{padding:12px 16px;border-top:1px solid var(--rule);vertical-align:top}
+.guide tr:first-child td{border-top:0}
+.guide td:first-child{width:90px;font-weight:700;white-space:nowrap}
+/* career */
+.job{display:grid;grid-template-columns:170px 1fr;gap:8px 24px;padding:24px 0;border-top:1px solid var(--rule)}
+.job:first-of-type{border-top:0;padding-top:8px}
+.job .when{color:var(--sub);font-size:14px;padding-top:3px}
+.job h3{margin:0;font-size:17px}
+.job .dom{margin:0 0 6px;color:var(--acc);font-size:14px;font-weight:500}
+.job p{margin:0;word-break:keep-all}
+@media (max-width:620px){.job{grid-template-columns:1fr}}
+/* more */
+.steps{display:flex;flex-wrap:wrap;gap:0;margin:20px 0 8px;padding:0;list-style:none;counter-reset:s}
+.steps li{counter-increment:s;flex:1 1 140px;padding:14px 14px 14px 16px;background:var(--paper);border:1px solid var(--rule);margin:0 -1px -1px 0;font-size:14px}
+.steps li::before{content:counter(s);display:inline-block;width:22px;height:22px;margin-right:8px;border-radius:50%;background:var(--acc);color:#fff;text-align:center;line-height:22px;font-size:12px;font-weight:700}
+.steps small{display:block;margin:4px 0 0 30px;color:var(--sub)}
+.proof{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:20px}
+@media (max-width:700px){.proof{grid-template-columns:1fr}}
+.proof article{background:var(--paper);border:1px solid var(--rule);padding:20px}
+.proof h3{margin:0 0 6px;font-size:16px}
+.proof p{margin:0 0 10px;font-size:15px;word-break:keep-all}
+.proof ul{margin:0 0 12px;padding-left:18px;font-size:14px;color:var(--sub)}
+.proof img{display:block;width:100%;height:auto;border:1px solid var(--rule);margin:8px 0 12px;background:var(--tint);min-height:40px}
+.links{display:flex;flex-wrap:wrap;gap:8px 20px;margin-top:20px;font-size:15px}
+details{background:var(--paper);border:1px solid var(--rule);margin:0 0 -1px}
+summary{display:grid;grid-template-columns:104px 80px 1fr;gap:12px;padding:14px 16px;cursor:pointer;font-size:15px;list-style:none;align-items:baseline}
+summary::-webkit-details-marker{display:none}
+summary .id{font-weight:700;font-size:14px}
+summary .kind{color:var(--acc);font-size:14px}
+details[open] summary{background:var(--tint)}
+details .body{padding:14px 16px;font-size:14px;color:var(--sub);border-top:1px solid var(--rule)}
+details .body b{color:var(--ink)}
+@media (max-width:620px){summary{grid-template-columns:1fr;gap:2px}}
+footer{padding:56px 0 72px;border-top:1px solid var(--rule)}
+footer h2{margin-bottom:12px}
+footer p{margin:0 0 16px}
+</style>
+</head>
+<body>
+<nav><div class="wrap"><b>성기현</b><a href="#core">핵심</a><a href="#career">경력</a><a href="#more">MCP 자동화</a><a href="https://github.com/kihyunqa/qa-portfolio">GitHub</a></div></nav>
+
+<main class="wrap">
+<header>
+  <p class="role">QA Engineer · 경력 6년 9개월</p>
+  <h1>앱·웹·백오피스부터 IoT, AI 음성까지 QA를 해왔습니다.</h1>
+  <p class="lead">사용자 흐름으로 시나리오를 설계하고, 화면 뒤 API까지 확인하고, 자동화는 유지보수 비용을 따져서 고릅니다.</p>
+  <p class="lead" style="margin-top:16px;font-size:16px">Claude Desktop + MCP 서버 5개로 TC 생성부터 Slack 알림까지 한 흐름으로 연결했습니다. <a href="#more">자세히 보기</a></p>
+  <p class="lead" style="margin-top:12px;font-size:15px;color:var(--sub)">GitHub: <a href="https://github.com/kihyunqa/qa-portfolio">github.com/kihyunqa/qa-portfolio</a></p>
+</header>
+
+<section id="core">
+  <h2>일하는 방식</h2>
+  <p class="note">경력기술서에 적은 업무를 네 가지로 묶었습니다.</p>
+  <dl class="rows">
+    <div class="row"><dt>사용자 흐름</dt><dd>차량 호출 → 예약 → 결제 → 반납까지, 사용자가 실제로 지나가는 흐름을 기준으로 시나리오를 설계하고 검증했습니다.</dd></div>
+    <div class="row"><dt>화면 뒤까지</dt><dd>Swagger로 API를 직접 호출해 요청·응답 정합성을 UI 검증과 함께 확인했습니다. 외부 연동 건은 사용자 앱과 관리자 화면 양쪽에 반영되는지까지 봤습니다.</dd></div>
+    <div class="row"><dt>자동화 판단</dt><dd>Cypress 레코딩 스크립트가 사소한 UI 수정에도 깨져 유지보수 시간이 절감 시간보다 커진다고 판단했습니다. 확대를 보류하고 핵심 흐름은 수동 회귀로 전환했으며, 자동화는 UI 변경이 적은 흐름부터 고른다는 기준을 얻었습니다.</dd></div>
+    <div class="row"><dt>끝까지 추적</dt><dd>1차 검증에서 찾은 이슈는 수정 뒤 2차 재검증까지 확인했습니다. VOC는 재현 경로를 확보하고, 재현 조건·영향 범위·우선순위를 담아 개발팀에 전달한 뒤 수정 확인까지 이어갔습니다.</dd></div>
+  </dl>
+</section>
+
+<section id="guide">
+  <h2>읽는 순서</h2>
+  <table class="guide">
+    <tr><td>30초</td><td>이 페이지 위쪽 — 일하는 방식 네 가지</td></tr>
+    <tr><td>3분</td><td><a href="#career">경력</a> — 회사별 담당 업무</td></tr>
+    <tr><td>더 보기</td><td><a href="#more">Claude MCP 자동화, 실제 동작 결과, 테스트케이스 샘플</a></td></tr>
+  </table>
+</section>
+
+<section id="career">
+  <h2>경력 6년 9개월</h2>
+  <div class="job">
+    <div class="when">2024.11 — 2025.02</div>
+    <div><h3>두플 · QA 파트장</h3><p class="dom">반도체 공정 시뮬레이션 QA</p><p>공정 변수 변동에 따른 시뮬레이션 결과 정합성 분석, 결과 오차 재현·검증. 파트원 업무 배정과 고객사 일정 조율.</p></div>
+  </div>
+  <div class="job">
+    <div class="when">2022.03 — 2024.02</div>
+    <div><h3>IMS Mobility · QA 대리</h3><p class="dom">모바일 앱 · 웹 · 백오피스 · 결제</p><p>기능·회귀 테스트, Swagger 기반 API 검증, 결제 검증, 이슈 트래킹 체계 구성.</p></div>
+  </div>
+  <div class="job">
+    <div class="when">2017.09 — 2022.01</div>
+    <div><h3>모비프렌 (삼성전자 파트너) · QA 주임</h3><p class="dom">AI Bixby · SmartThings IoT · CMC</p><p>Bixby ASR 정확도 검증, SmartThings 다중 기기 연동·CMC 통화 연동 검증.</p></div>
+  </div>
+</section>
+
+<section id="more">
+  <h2>더 보기: 대화 한 번으로 TC 생성, MCP 5개로 연결</h2>
+  <p class="note">매 릴리즈 반복되는 TC 작성·문서화·팀 알림을 Claude Desktop + MCP 서버 5개로 한 흐름에 연결했습니다. TC는 가상의 로그인·결제 서비스를 기준으로 만든 데모입니다.</p>
+  <ol class="steps">
+    <li>기능명세 분석<small>LLM</small></li>
+    <li>TC 자동 생성<small>Filesystem MCP</small></li>
+    <li>E2E 실행<small>Playwright MCP</small></li>
+    <li>결과 배포<small>GitHub MCP</small></li>
+    <li>알림·문서화<small>Slack · Notion MCP</small></li>
+  </ol>
+
+  <div class="proof">
+    <article>
+      <h3>Notion MCP 실제 연동</h3>
+      <p>Claude Desktop에서 notion MCP 명령 한 번으로 "로그인 기능 테스트케이스" 페이지가 자동 생성됐습니다.</p>
+      <img src="screenshots/notion-tc-page.png" alt="Notion에 TC 페이지가 자동 생성된 화면" loading="lazy">
+      <ul><li>페이지 자동 생성 확인</li><li>해피패스·네거티브·엣지케이스 분류 기록</li></ul>
+      <a href="https://github.com/kihyunqa/qa-portfolio/blob/main/testcase_mcp-integration.md">MCP TC 파일 보기</a>
+    </article>
+    <article>
+      <h3>Slack MCP 실제 알림</h3>
+      <p>slack MCP로 채널에 QA 알림을 실제로 발송했고, TC 파일이 바뀌면 GitHub Actions가 알림을 보냅니다.</p>
+      <img src="screenshots/slack-notification.png" alt="Slack에 QA 알림이 발송된 화면" loading="lazy">
+      <ul><li>QA 완료 메시지 실제 발송 확인</li><li>TC 파일 변경 시 커밋·작성자·링크 자동 전달</li></ul>
+      <a href="https://github.com/kihyunqa/qa-portfolio/blob/main/.github/workflows/qa-notify.yml">Actions workflow 보기</a>
+    </article>
+  </div>
+
+  <div class="links">
+    <a href="https://github.com/kihyunqa/qa-portfolio/tree/main/playwright-tests">Playwright spec 12개</a>
+    <a href="https://github.com/kihyunqa/qa-portfolio/commits/main">커밋 이력</a>
+    <a href="https://kihyunqa.github.io/qa-portfolio/tc-manager/">TC 관리 툴 데모</a>
+  </div>
+
+  <h2 style="margin-top:48px">생성된 테스트케이스 샘플</h2>
+  <p class="note">행을 누르면 전제조건·스텝·기대 결과가 열립니다. AI가 만든 초안이며, 실제 서비스에서는 기획 문서와 대조한 검토가 필요합니다.</p>
+  <div>
+    <details><summary><span class="id">AUTH-001</span><span class="kind">해피패스</span><span>유효한 자격증명으로 로그인 (P1)</span></summary>
+      <div class="body"><b>전제조건</b> 가입된 계정 존재<br><b>스텝</b> 이메일·비밀번호 입력 → 로그인 버튼 클릭<br><b>기대 결과</b> /dashboard로 리다이렉트, 세션 토큰 발급 확인</div></details>
+    <details><summary><span class="id">PAY-HP-001</span><span class="kind">해피패스</span><span>정상 카드로 결제 완료 (P1)</span></summary>
+      <div class="body"><b>전제조건</b> 결제 테스트 카드 준비<br><b>스텝</b> 장바구니 → 결제 페이지 → 테스트 카드 입력 → 결제 완료<br><b>기대 결과</b> 주문 완료 페이지 이동, 주문번호 생성 확인</div></details>
+    <details><summary><span class="id">AUTH-007</span><span class="kind">네거티브</span><span>5회 로그인 실패 후 계정 잠금 (P1)</span></summary>
+      <div class="body"><b>전제조건</b> 잘못된 비밀번호 준비<br><b>스텝</b> 오류 비밀번호로 5회 연속 로그인 시도<br><b>기대 결과</b> 5회 초과 시 계정 잠금 메시지 노출, 추가 시도 차단</div></details>
+    <details><summary><span class="id">PAY-N-005</span><span class="kind">네거티브</span><span>잔액 부족 카드 결제 시도 (P1)</span></summary>
+      <div class="body"><b>전제조건</b> 잔액 부족 테스트 카드 준비<br><b>스텝</b> 잔액 부족 카드로 결제 시도 → PG사 응답 확인<br><b>기대 결과</b> 결제 실패 메시지 노출, 주문 미생성 확인</div></details>
+    <details><summary><span class="id">SEC-N-002</span><span class="kind">네거티브</span><span>만료된 JWT 토큰으로 API 호출 (P1)</span></summary>
+      <div class="body"><b>전제조건</b> 만료된 JWT 토큰 보유<br><b>스텝</b> 만료 토큰을 Authorization 헤더에 삽입 → 보호된 API 호출<br><b>기대 결과</b> 403 Forbidden 확인, 데이터 노출 없음</div></details>
+    <details><summary><span class="id">PAY-012</span><span class="kind">엣지케이스</span><span>다중 상품 + 할인 소수점 오차 (P1)</span></summary>
+      <div class="body"><b>전제조건</b> 소수점 단가 상품 3종, 할인쿠폰 1매<br><b>스텝</b> 장바구니 담기 → 쿠폰 적용 → 결제<br><b>기대 결과</b> 할인은 최종 합산 후 1회만 적용, 소수점 반올림 오차 0원</div></details>
+  </div>
+  <p style="margin-top:16px"><a href="https://github.com/kihyunqa/qa-portfolio">전체 TC 파일 보기</a></p>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <h2>QA 포지션을 찾고 있습니다</h2>
+    <p>경력 6년 9개월 · Claude MCP 5개 자동화 · Playwright E2E</p>
+    <p><a href="mailto:kihyun.qa@gmail.com">kihyun.qa@gmail.com</a> · <a href="https://github.com/kihyunqa/qa-portfolio">GitHub</a></p>
+  </div>
+</footer>
+</body>
+</html>
